@@ -22,7 +22,7 @@ def main():
     # ------------------------------------------------------------------
     # OPTION 1: Set your API key here (Easiest for testing)
     # ------------------------------------------------------------------
-    manual_api_key = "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"
+    manual_api_key = ""
 
     # ------------------------------------------------------------------
     # OPTION 2: Load from environment variable (Best for production)
